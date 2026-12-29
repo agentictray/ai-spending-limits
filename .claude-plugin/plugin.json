@@ -1,0 +1,19 @@
+{
+  "name": "ai-spending-limits",
+  "version": "1.0.1",
+  "description": "Finds everything your AI agents can spend or delete, and gives you the limit to set on each. Works from an export of your card payments, or on a code project.",
+  "author": {
+    "name": "Traiano",
+    "url": "https://github.com/agentictray"
+  },
+  "homepage": "https://github.com/agentictray/ai-spending-limits",
+  "license": "MIT",
+  "keywords": [
+    "ai-agents",
+    "ai-spending-limits",
+    "spending-limits",
+    "company-card",
+    "code-review",
+    "guardrails"
+  ]
+}

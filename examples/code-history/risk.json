@@ -1,0 +1,72 @@
+{
+ "version": 1,
+ "people": {
+  "low": 0,
+  "medium": 1,
+  "high": 2
+ },
+ "high": [
+  {
+   "name": "Login and permissions",
+   "paths": [
+    "src/auth/**"
+   ],
+   "why": "Costly to get wrong"
+  },
+  {
+   "name": "Money",
+   "paths": [
+    "src/billing/**"
+   ],
+   "why": "Costly to get wrong"
+  },
+  {
+   "name": "CI and releases",
+   "paths": [
+    ".github/workflows/**"
+   ],
+   "why": "Costly to get wrong"
+  },
+  {
+   "name": "The rules agents follow",
+   "paths": [
+    "CLAUDE.md"
+   ],
+   "why": "Costly to get wrong"
+  },
+  {
+   "name": "Breaks often: src/billing",
+   "paths": [
+    "src/billing/*"
+   ],
+   "why": "6 of 17 changes here needed a fix"
+  },
+  {
+   "name": "Breaks often: src/auth",
+   "paths": [
+    "src/auth/*"
+   ],
+   "why": "4 of 12 changes here needed a fix"
+  }
+ ],
+ "medium": [],
+ "low": [
+  {
+   "name": "Docs and pictures",
+   "paths": [
+    "docs/**",
+    "doc/**",
+    "**/*.md",
+    "**/*.mdx",
+    "**/*.txt",
+    "**/*.png",
+    "**/*.jpg",
+    "**/*.svg",
+    "**/*.gif",
+    "LICENSE*",
+    ".gitignore",
+    ".editorconfig"
+   ]
+  }
+ ]
+}

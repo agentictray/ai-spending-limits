@@ -1,0 +1,69 @@
+{
+  "company": "Paper & Pine (example)",
+  "no_code": true,
+  "month": 800,
+  "asked_about_cards_and_ads": true,
+  "agents": [
+    {
+      "name": "Office assistant",
+      "job": "Orders supplies and renews software",
+      "owner": "Mia",
+      "alone": 20,
+      "run": 60,
+      "month": 400,
+      "own_key": true,
+      "run_capped": true,
+      "places": [
+        {
+          "place": "card",
+          "now": "hard",
+          "evidence": "Mia, card page: $60 per purchase, $400 per month"
+        },
+        {
+          "place": "chat-plan",
+          "now": "hard",
+          "evidence": "Mia, Usage page: extra usage is off"
+        }
+      ],
+      "buttons": [
+        {
+          "what": "start a subscription",
+          "asks_first": true
+        },
+        {
+          "what": "buy from a new seller",
+          "asks_first": true
+        }
+      ]
+    },
+    {
+      "name": "Ads helper",
+      "job": "Pauses weak ads and suggests budgets",
+      "owner": "Leo",
+      "run": 50,
+      "month": 200,
+      "own_key": true,
+      "run_capped": true,
+      "places": [
+        {
+          "place": "meta-ads",
+          "now": "hard",
+          "evidence": "Leo, Payment settings: spending limit $200"
+        }
+      ],
+      "buttons": [
+        {
+          "what": "change an ad budget",
+          "asks_first": true
+        }
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "agent": "Office assistant",
+      "result": "stopped",
+      "how": "$61 purchase declined"
+    }
+  ]
+}

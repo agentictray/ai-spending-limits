@@ -1,0 +1,4 @@
+interface:
+  display_name: "ai-spending-limits"
+  short_description: "See what your AI agents can spend, and limit it"
+  default_prompt: "Use $ai-spending-limits to show what my agents can spend or delete, and the limit for each."

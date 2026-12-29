@@ -1,0 +1,117 @@
+{
+  "folder": "before",
+  "date": "2026-12-28",
+  "files_read": 5,
+  "places": [
+    {
+      "place": "claude",
+      "name": "Claude API",
+      "where": [
+        ".github/workflows/nightly.yml:13",
+        "agents/ads.mjs:2",
+        "agents/research.py:4",
+        "agents/support_bot.py:2"
+      ]
+    },
+    {
+      "place": "github-actions",
+      "name": "GitHub Actions",
+      "where": [
+        ".github/workflows/nightly.yml"
+      ]
+    },
+    {
+      "place": "meta-ads",
+      "name": "Facebook and Instagram ads",
+      "where": [
+        "agents/ads.mjs:5"
+      ]
+    },
+    {
+      "place": "claude-code",
+      "name": "Claude Code",
+      "where": [
+        "agents/nightly.sh:2"
+      ]
+    },
+    {
+      "place": "stripe",
+      "name": "Stripe key",
+      "where": [
+        "agents/support_bot.py:3"
+      ]
+    }
+  ],
+  "other_paid_services": [
+    {
+      "key": "SEARCH_API_KEY",
+      "where": "agents/research.py:8"
+    }
+  ],
+  "shared_keys": [
+    {
+      "key": "ANTHROPIC_API_KEY",
+      "where": [
+        ".github/workflows/nightly.yml",
+        "agents/ads.mjs",
+        "agents/research.py",
+        "agents/support_bot.py"
+      ]
+    }
+  ],
+  "no_limit": [
+    {
+      "where": ".github/workflows/nightly.yml:1",
+      "what": "This job can run for 6 hours",
+      "fix": "GitHub's default is 360 minutes. Add timeout-minutes: 15 to the job."
+    },
+    {
+      "where": ".github/workflows/nightly.yml:1",
+      "what": "Every push starts another paid run",
+      "fix": "Add a concurrency group with cancel-in-progress: true, so a new push stops the old run."
+    },
+    {
+      "where": "agents/nightly.sh:2",
+      "what": "claude -p with no money limit",
+      "fix": "Add --max-budget-usd 5 --max-turns 30. Both have no limit by default."
+    },
+    {
+      "where": "agents/research.py:5",
+      "what": "LangGraph with its default limit",
+      "fix": "In Python the default is 10,007 steps. Pass recursion_limit: 25 in the config."
+    },
+    {
+      "where": "agents/support_bot.py:13",
+      "what": "A loop that calls the model with no end",
+      "fix": "Put SpendGuard around the call, or count the turns and stop."
+    }
+  ],
+  "money_buttons": [
+    {
+      "where": "agents/ads.mjs:11",
+      "what": "change an ad budget"
+    },
+    {
+      "where": "agents/support_bot.py:9",
+      "what": "refund a customer"
+    }
+  ],
+  "keys_in_files": [],
+  "can_break": [],
+  "no_brakes": [],
+  "connected_tools": [],
+  "models": {
+    "claude-opus-5-6": [
+      "agents/ads.mjs",
+      "agents/research.py",
+      "agents/support_bot.py"
+    ]
+  },
+  "files_that_spend": [
+    ".github/workflows/nightly.yml",
+    "agents/ads.mjs",
+    "agents/nightly.sh",
+    "agents/research.py",
+    "agents/support_bot.py"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "ai-spending-limits",
+  "owner": {
+    "name": "Traiano",
+    "url": "https://github.com/agentictray"
+  },
+  "plugins": [
+    {
+      "name": "ai-spending-limits",
+      "source": "./",
+      "description": "Finds everything your AI agents can spend or delete, and gives you the limit to set on each."
+    }
+  ]
+}

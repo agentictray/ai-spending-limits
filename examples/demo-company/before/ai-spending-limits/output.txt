@@ -1,0 +1,71 @@
+before: 5 files read
+
+Can spend money: 6
+  Claude API (.github/workflows/nightly.yml:13)
+  GitHub Actions (.github/workflows/nightly.yml)
+  Facebook and Instagram ads (agents/ads.mjs:5)
+  Claude Code (agents/nightly.sh:2)
+  Stripe key (agents/support_bot.py:3)
+  SEARCH_API_KEY (agents/research.py:8)
+
+Nothing stops it: 5
+  .github/workflows/nightly.yml:1  This job can run for 6 hours. GitHub's default is 360 minutes. Add timeout-minutes: 15 to the job.
+  .github/workflows/nightly.yml:1  Every push starts another paid run. Add a concurrency group with cancel-in-progress: true, so a new push stops the old run.
+  agents/nightly.sh:2  claude -p with no money limit. Add --max-budget-usd 5 --max-turns 30. Both have no limit by default.
+  agents/research.py:5  LangGraph with its default limit. In Python the default is 10,007 steps. Pass recursion_limit: 25 in the config.
+  agents/support_bot.py:13  A loop that calls the model with no end. Put SpendGuard around the call, or count the turns and stop.
+
+Money buttons it can press: 2
+  agents/ads.mjs:11  change an ad budget
+  agents/support_bot.py:9  refund a customer
+
+One key, several agents: 1
+  ANTHROPIC_API_KEY in .github/workflows/nightly.yml, agents/ads.mjs, agents/research.py, agents/support_bot.py
+
+$381 at API list prices, last 30 days
+
+  Worst day      $218 on 2026-12-19
+  Worst hour     $44.43 at 2026-12-19 05:00
+  Usual run      $0.58, biggest $53.65, 265 runs
+
+If that hour repeats all night, 11 to 8, you wake up to $400.
+One run cost 92 times your usual one: nightly-tests, 2026-12-19 02:12. Open that one first.
+
+Where it went
+        $250  nightly-tests
+      $85.26  support-bot
+      $26.78  research
+      $18.23  ads
+
+Which model
+        $381  claude-opus-5-6
+
+Start with: $2 a run, $20 a day, $300 a month
+
+On a subscription this isn't your bill: it's what the same work costs on the API.
+The logs can miss part of what the model wrote, so read it as "at least".
+
+Demo Lamp Co (example): 2 of 7
+
+  Done   1. List what it can touch. 4 agents, 6 places to spend.
+  Done   2. See what it already cost. $381 at API prices, worst day $218.
+  Fix    3. Swap alerts for hard stops. 8 of 9 places can't stop the spending: Support bot
+            (Claude API), Support bot (Stripe key), Night test agent (Claude API), Night
+            test agent (Claude Code) and more.
+  Fix    4. Give each agent its own key. No key of their own: Support bot, Night test agent,
+            Price research, Ads agent. You can't stop one without stopping the others.
+  Fix    5. Cap every run. 5 places in the code with no end. First:
+            .github/workflows/nightly.yml:1.
+  Fix    6. Decide who says yes. Support bot can refund a customer; Ads agent can change an
+            ad budget. Nobody has to say yes.
+  Check  7. Pull the switch once. Nobody has seen it stop yet: Support bot, Night test
+            agent, Price research, Ads agent.
+
+If your worst hour went on all night: $400.
+The most your day limits allow in one night: $100, once every box is filled.
+
+Fill these first
+  1. Facebook and Instagram ads for Ads agent. Nothing stops it today.
+  2. Stripe key for Support bot. Nothing stops it today.
+  3. Claude Code for Night test agent. Nothing stops it today.
+     All 6, with every click: ai-spending-limits/set-these.md

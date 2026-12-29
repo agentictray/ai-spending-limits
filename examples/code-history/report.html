@@ -1,0 +1,28 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>lamp-shop: 1 of 7</title>
+<style>:root{--l:#dfe2ee;--g:#0b6b3f;--r:#c3271b}*{box-sizing:border-box}body{margin:0;font-size:17px;line-height:1.5}h1{font-size:60px;line-height:1.05;letter-spacing:-.03em;margin:0}h2{font-size:26px;margin:40px 0 8px;letter-spacing:-.015em}p{margin:2px 0}
+table{border-collapse:collapse;width:100%}td{border-top:1px solid var(--l);padding:12px 8px 12px 0;vertical-align:top;overflow-wrap:anywhere}td:last-child{text-align:right;white-space:nowrap}i{font-style:normal;font-weight:600;text-transform:capitalize}.pass i{color:var(--g)}.fix i{color:var(--r)}
+li{margin:0 0 12px}pre{white-space:pre-wrap;font:15px/1.55 ui-monospace,Menlo,monospace;border-top:1px solid var(--l);padding-top:20px}
+:root{color-scheme:light}body{background:#e6cfba linear-gradient(180deg,#344b9e 150px,#8f94bd 620px,#e6cfba 1100px) no-repeat;color:#14161f;padding:0 16px;font-family:"SF Pro Text",-apple-system,BlinkMacSystemFont,Inter,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"SF Pro Display",-apple-system,BlinkMacSystemFont,Inter,"Segoe UI",sans-serif}main{background:#fff;position:relative;max-width:900px;margin:136px auto 64px;padding:48px 52px}a{color:#2b3ae6}
+.bot{position:absolute;left:36px;top:-94px;width:104px;height:104px;transform:rotate(-4deg)}
+@media(max-width:600px){body{padding:0 10px}main{margin-top:108px;padding:30px 20px}.bot{left:16px;top:-75px;width:84px;height:84px}}
+@media print{body{background:#fff}.bot{display:none}main{margin:0;padding:0}}
+</style>
+<main><svg class=bot viewBox="0 0 18 18" aria-hidden=true><defs><linearGradient id=g x1=".2" x2=".75" y2="1"><stop stop-color="#ff9892"/><stop offset=".52" stop-color="#f45e59"/><stop offset="1" stop-color="#cc373e"/></linearGradient></defs><g fill="url(#g)"><path d="M9 1.15 16.3 3.8V9.4c0 3.9-3 6.6-7.3 7.6C4.8 16 1.7 13.3 1.7 9.4V3.8Z"/></g><g fill="#15131c"><circle cx="6.4" cy="8.35" r="1.29"/><circle cx="11.6" cy="8.35" r="1.29"/></g></svg><p>lamp-shop, 2026-12-28<h1>1 of 7</h1><h2>Fix first</h2><ol><li><b>Put a person on billing and login</b><p>Most of what broke was there, and nobody has to look.<li><b>Tell the AI reviewer when to stop</b><p>Copy REVIEW.md: all bugs in round 1, stop after round 3.</ol><h2>The 7 steps</h2><table><tr class=check><td>1<td><b>Give every task one owner</b><p>10 of your last 28 changes are signed by an agent. Up to 2 landed in one day. Ask how tasks get handed out.<td><i>check</i><tr class=fix><td>2<td><b>Prove it runs</b><p>CI runs your tests. Nothing tells an agent how to start the app and use it like a person.<td><i>fix</i><tr class=fix><td>3<td><b>Let the change pick its reviewer</b><p>No CODEOWNERS file. A login change and a typo get the same review.<td><i>fix</i><tr class=fix><td>4<td><b>Stop the review after 3 rounds</b><p>Nothing tells your AI reviewer when to stop.<td><i>fix</i><tr class=check><td>5<td><b>Break it before your users do</b><p>When a change broke, the fix took 28 hours (median). Look for a drill in the last 90 days.<td><i>check</i><tr class=pass><td>6<td><b>Delete rules your agents wrote</b><p>3 hard rules, 18 words. In 180 days you added 0 and deleted 0.<td><i>pass</i><tr class=check><td>7<td><b>Add agents only if the job splits</b><p>Time one real job with 1 agent, then with 4.<td><i>check</i></table><h2>The numbers</h2><pre>WHAT BROKE, since 2026-02-01 (not checked)
+18 of 139 changes (13%)
+   Reverted          0
+   Fixed in 14 days  18
+   Median time to the fix: 28 hours
+
+WHO HAS TO LOOK, if you used this map
+Tried on 42 past changes it never saw
+         People  Changes   Broke
+High     2       11 (26%)  4 of 4
+Medium   1       19 (45%)  0 of 4
+Low      0       12 (29%)  0 of 4
+
+YOUR RULES
+3 hard rules in 1 file, 18 words
+   Written with an agent   0
+   Added in 180 days       0
+   Deleted in 180 days     0</pre></main>

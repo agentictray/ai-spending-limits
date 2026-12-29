@@ -1,0 +1,117 @@
+{
+  "company": "Demo Lamp Co (example)",
+  "month": 600,
+  "asked_about_cards_and_ads": true,
+  "agents": [
+    {
+      "name": "Support bot",
+      "job": "Answers customer emails",
+      "owner": "Ana",
+      "run": 2,
+      "day": 20,
+      "month": 200,
+      "places": [
+        {
+          "place": "claude",
+          "now": "alert",
+          "evidence": "Sample data"
+        },
+        {
+          "place": "stripe",
+          "now": "none",
+          "evidence": "Sample data"
+        }
+      ],
+      "own_key": false,
+      "run_capped": false,
+      "buttons": [
+        {
+          "what": "refund a customer",
+          "asks_first": false
+        }
+      ]
+    },
+    {
+      "name": "Night test agent",
+      "job": "Fixes broken tests",
+      "owner": "Ben",
+      "run": 5,
+      "day": 15,
+      "month": 150,
+      "places": [
+        {
+          "place": "claude",
+          "now": "alert",
+          "evidence": "Sample data"
+        },
+        {
+          "place": "claude-code",
+          "now": "none",
+          "evidence": "Sample data"
+        },
+        {
+          "place": "github-actions",
+          "now": "alert",
+          "evidence": "Sample data",
+          "limit": 50
+        }
+      ],
+      "own_key": false,
+      "run_capped": false,
+      "buttons": []
+    },
+    {
+      "name": "Price research",
+      "job": "Reads rival prices",
+      "owner": "Ana",
+      "run": 3,
+      "day": 10,
+      "month": 100,
+      "places": [
+        {
+          "place": "claude",
+          "now": "alert",
+          "evidence": "Sample data"
+        },
+        {
+          "place": "SEARCH_API_KEY",
+          "now": "unknown",
+          "limit": 30
+        }
+      ],
+      "own_key": false,
+      "run_capped": false,
+      "buttons": []
+    },
+    {
+      "name": "Ads agent",
+      "job": "Moves the ad budget",
+      "owner": "Cleo",
+      "run": 1,
+      "day": 5,
+      "month": 50,
+      "places": [
+        {
+          "place": "claude",
+          "now": "alert",
+          "evidence": "Sample data"
+        },
+        {
+          "place": "meta-ads",
+          "now": "none",
+          "evidence": "Sample data",
+          "limit": 1500
+        }
+      ],
+      "own_key": false,
+      "run_capped": true,
+      "buttons": [
+        {
+          "what": "change an ad budget",
+          "asks_first": false
+        }
+      ]
+    }
+  ],
+  "tests": []
+}

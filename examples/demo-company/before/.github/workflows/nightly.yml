@@ -1,0 +1,13 @@
+name: Fix the tests at night
+on:
+  push:
+  schedule:
+    - cron: "0 2 * * *"
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: ./agents/nightly.sh
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}

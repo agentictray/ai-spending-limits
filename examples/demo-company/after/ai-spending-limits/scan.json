@@ -1,0 +1,58 @@
+{
+  "folder": "after",
+  "date": "2026-12-28",
+  "files_read": 5,
+  "places": [
+    {
+      "place": "claude",
+      "name": "Claude API",
+      "where": [
+        ".github/workflows/nightly.yml:17",
+        "agents/ads.mjs:2",
+        "agents/research.py:4",
+        "agents/support_bot.py:4"
+      ]
+    },
+    {
+      "place": "github-actions",
+      "name": "GitHub Actions",
+      "where": [
+        ".github/workflows/nightly.yml"
+      ]
+    },
+    {
+      "place": "claude-code",
+      "name": "Claude Code",
+      "where": [
+        "agents/nightly.sh:2"
+      ]
+    }
+  ],
+  "other_paid_services": [
+    {
+      "key": "SEARCH_API_KEY",
+      "where": "agents/research.py:10"
+    }
+  ],
+  "shared_keys": [],
+  "no_limit": [],
+  "money_buttons": [],
+  "keys_in_files": [],
+  "can_break": [],
+  "no_brakes": [],
+  "connected_tools": [],
+  "models": {
+    "claude-opus-5-6": [
+      "agents/ads.mjs",
+      "agents/research.py",
+      "agents/support_bot.py"
+    ]
+  },
+  "files_that_spend": [
+    ".github/workflows/nightly.yml",
+    "agents/ads.mjs",
+    "agents/nightly.sh",
+    "agents/research.py",
+    "agents/support_bot.py"
+  ]
+}

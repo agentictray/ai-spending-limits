@@ -1,0 +1,56 @@
+lamp-shop: 139 changes read, 18 broke (0 reverted, the rest fixed within 14 days).
+Wrote audit.json, risk.json, pairs-old.md and pairs-new.md in ai-spending-limits/changes/
+1  Give every task one owner           CHECK
+   10 of your last 28 changes are signed by an agent. Up to 2 landed in one day. Ask how tasks get handed out.
+2  Prove it runs                       FIX
+   CI runs your tests. Nothing tells an agent how to start the app and use it like a person.
+3  Let the change pick its reviewer    FIX
+   No CODEOWNERS file. A login change and a typo get the same review.
+4  Stop the review after 3 rounds      FIX
+   Nothing tells your AI reviewer when to stop.
+5  Break it before your users do       CHECK
+   When a change broke, the fix took 28 hours (median). Look for a drill in the last 90 days.
+6  Delete rules your agents wrote      PASS
+   3 hard rules, 18 words. In 180 days you added 0 and deleted 0.
+7  Add agents only if the job splits   CHECK
+   Time one real job with 1 agent, then with 4.
+
+RISK MAP, tried on 42 changes it never saw (2026-08-27 to 2026-11-28)
+   high    2 people      11 changes (26%)      4 of 4 that broke
+   medium  1 people      19 changes (45%)      0 of 4 that broke
+   low     0 people      12 changes (29%)      0 of 4 that broke
+
+YOUR CHANGES   lamp-shop   1 of 7
+
+1  Give every task one owner           CHECK
+2  Prove it runs                       FIX
+3  Let the change pick its reviewer    FIX
+4  Stop the review after 3 rounds      FIX
+5  Break it before your users do       CHECK
+6  Delete rules your agents wrote      PASS
+7  Add agents only if the job splits   CHECK
+
+FIX FIRST
+1  Put a person on billing and login
+2  Tell the AI reviewer when to stop
+
+WHAT BROKE, since 2026-02-01 (not checked)
+18 of 139 changes (13%)
+   Reverted          0
+   Fixed in 14 days  18
+   Median time to the fix: 28 hours
+
+WHO HAS TO LOOK, if you used this map
+Tried on 42 past changes it never saw
+         People  Changes   Broke
+High     2       11 (26%)  4 of 4
+Medium   1       19 (45%)  0 of 4
+Low      0       12 (29%)  0 of 4
+
+YOUR RULES
+3 hard rules in 1 file, 18 words
+   Written with an agent   0
+   Added in 180 days       0
+   Deleted in 180 days     0
+
+Report: ai-spending-limits/changes/report.html

@@ -1,0 +1,60 @@
+{
+  "company": "Paper & Pine (example)",
+  "no_code": true,
+  "month": 800,
+  "asked_about_cards_and_ads": true,
+  "agents": [
+    {
+      "name": "Office assistant",
+      "job": "Orders supplies and renews software",
+      "owner": "Mia",
+      "alone": 20,
+      "run": 60,
+      "month": 400,
+      "own_key": false,
+      "run_capped": false,
+      "places": [
+        {
+          "place": "card",
+          "now": "none"
+        },
+        {
+          "place": "chat-plan",
+          "now": "unknown"
+        }
+      ],
+      "buttons": [
+        {
+          "what": "start a subscription",
+          "asks_first": false
+        },
+        {
+          "what": "buy from a new seller",
+          "asks_first": false
+        }
+      ]
+    },
+    {
+      "name": "Ads helper",
+      "job": "Pauses weak ads and suggests budgets",
+      "owner": "Leo",
+      "run": 50,
+      "month": 200,
+      "own_key": false,
+      "run_capped": false,
+      "places": [
+        {
+          "place": "meta-ads",
+          "now": "none"
+        }
+      ],
+      "buttons": [
+        {
+          "what": "change an ad budget",
+          "asks_first": false
+        }
+      ]
+    }
+  ],
+  "tests": []
+}

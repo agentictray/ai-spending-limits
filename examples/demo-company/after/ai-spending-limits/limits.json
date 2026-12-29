@@ -1,0 +1,129 @@
+{
+  "company": "Demo Lamp Co (example)",
+  "month": 600,
+  "asked_about_cards_and_ads": true,
+  "agents": [
+    {
+      "name": "Support bot",
+      "job": "Answers customer emails",
+      "owner": "Ana",
+      "run": 2,
+      "day": 20,
+      "month": 200,
+      "places": [
+        {
+          "place": "claude",
+          "now": "hard",
+          "evidence": "Sample data. In a real run: who saw the setting and what it said"
+        },
+        {
+          "place": "stripe",
+          "now": "hard",
+          "evidence": "Sample data. In a real run: who saw the setting and what it said"
+        }
+      ],
+      "own_key": true,
+      "run_capped": true,
+      "buttons": [
+        {
+          "what": "refund a customer",
+          "asks_first": true
+        }
+      ]
+    },
+    {
+      "name": "Night test agent",
+      "job": "Fixes broken tests",
+      "owner": "Ben",
+      "run": 5,
+      "day": 15,
+      "month": 150,
+      "places": [
+        {
+          "place": "claude",
+          "now": "hard",
+          "evidence": "Sample data. In a real run: who saw the setting and what it said"
+        },
+        {
+          "place": "claude-code",
+          "now": "hard",
+          "evidence": "Sample data. In a real run: who saw the setting and what it said"
+        },
+        {
+          "place": "github-actions",
+          "now": "hard",
+          "evidence": "Sample data. In a real run: who saw the setting and what it said",
+          "limit": 50
+        }
+      ],
+      "own_key": true,
+      "run_capped": true,
+      "buttons": []
+    },
+    {
+      "name": "Price research",
+      "job": "Reads rival prices",
+      "owner": "Ana",
+      "run": 3,
+      "day": 10,
+      "month": 100,
+      "places": [
+        {
+          "place": "claude",
+          "now": "hard",
+          "evidence": "Sample data. In a real run: who saw the setting and what it said"
+        },
+        {
+          "place": "SEARCH_API_KEY",
+          "now": "hard",
+          "evidence": "Demo: prepaid balance of $30, auto top-up off",
+          "limit": 30
+        }
+      ],
+      "own_key": true,
+      "run_capped": true,
+      "buttons": []
+    },
+    {
+      "name": "Ads agent",
+      "job": "Suggests the ad budget",
+      "owner": "Cleo",
+      "run": 1,
+      "day": 5,
+      "month": 50,
+      "places": [
+        {
+          "place": "claude",
+          "now": "hard",
+          "evidence": "Sample data. In a real run: who saw the setting and what it said"
+        },
+        {
+          "place": "meta-ads",
+          "now": "hard",
+          "evidence": "Sample data. In a real run: who saw the setting and what it said",
+          "limit": 1500
+        }
+      ],
+      "own_key": true,
+      "run_capped": true,
+      "buttons": [
+        {
+          "what": "change an ad budget",
+          "asks_first": true
+        }
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "agent": "Support bot",
+      "result": "stopped",
+      "how": "Run with a fake reply that never ends, tests/test_demo.py"
+    },
+    {
+      "agent": "Price research",
+      "result": "stopped",
+      "how": "Same"
+    }
+  ]
+}

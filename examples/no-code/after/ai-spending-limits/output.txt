@@ -1,0 +1,42 @@
+$2,119 in 43 purchases, 87 days
+
+  Biggest one    $612, Bulk Chairs Direct
+  Worst day      $612 on 2026-11-19
+
+Who got the money
+        $612  Bulk Chairs Direct
+        $600  Facebook ads  (AI or ads)
+        $289  Parcel Place
+        $162  Corner Coffee Co
+        $122  Ink & Toner 24
+        $117  Staple Barn
+         $97  Mailbirdie
+         $75  OpenAI (ChatGPT)  (AI or ads)
+
+Comes back every month
+         $39  Mailbirdie, was $29
+         $25  OpenAI (ChatGPT)
+         $15  Canvasly Pro
+
+New in the last 30 days of this file: Bulk Chairs Direct
+
+Start the agent's card with
+         $20  it may pay alone
+         $50  most for one purchase
+        $500  most for one month
+
+With that, it would have asked you about 15 of your last 20 purchases. That's a lot. Set the first amount to $50 and it only asks about the big ones.
+These come from all the purchases above. Only one job? Add --only "seller|seller". Something bought by mistake? Leave it out with --without "seller".
+
+Paper & Pine (example): 6 of 7
+
+  Done   1. List what it can touch. 2 agents, 3 places to spend.
+  Done   2. See what it already cost. $2,119 on the card, worst day $612.
+  Done   3. Set limits that really stop it. Every place stops by itself.
+  Done   4. Give each agent its own card or login. One card or login for each agent, so you
+            can switch off one.
+  Done   5. Cap every purchase. Every purchase has a limit.
+  Done   6. Decide who says yes. A person says yes before anything you can't undo.
+  Check  7. Test each limit once. Nobody has seen it stop yet: Ads helper.
+
+The most your agents can cost in one month: $600, once every box is filled.

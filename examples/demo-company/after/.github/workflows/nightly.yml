@@ -1,0 +1,17 @@
+name: Fix the tests at night
+on:
+  push:
+  schedule:
+    - cron: "0 2 * * *"
+concurrency:
+  group: nightly
+  cancel-in-progress: true
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - run: ./agents/nightly.sh
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.NIGHTLY_ANTHROPIC_KEY }}
